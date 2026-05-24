@@ -1,0 +1,38 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="container mt-4">
+    <div class="row">
+        <div class="col-md-6">
+            {% if product.image_data %}
+            <img src="{{ product.image_data }}" 
+                 alt="{{ product.product_name }}" 
+                 class="img-fluid rounded shadow-sm">
+            {% endif %}
+        </div>
+        <div class="col-md-6">
+            <h2>{{ product.product_name }}</h2>
+            <hr>
+            <dl class="row">
+                <dt class="col-sm-3">Code</dt>
+                <dd class="col-sm-9"><code>{{ product.code_production }}</code></dd>
+                
+                <dt class="col-sm-3">Price</dt>
+                <dd class="col-sm-9">{{ product.price }}</dd>
+                
+                {% if product.description %}
+                <dt class="col-sm-3">Description</dt>
+                <dd class="col-sm-9">{{ product.description }}</dd>
+                {% endif %}
+            </dl>
+            
+            <div class="mt-4">
+                <a href="{% url 'dwg2quotation:catalogo' %}" class="btn btn-outline-secondary">
+                    <i class="fas fa-arrow-left"></i>
+                    <span class="mx-2">|</span>
+                    Torna al Catalogo
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

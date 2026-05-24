@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Django
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+media/
+
+# Environment variables
+.env
+.venv
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Runtime generated files
+prediction.jpg
+analysis_results.json
+
+# FAISS / ML model artifacts
+faiss_index.bin
+product_ids.npy
+
+# Databases
+*.sqlite3
+*.sqlite
+qm.db
+
+# Backups
+backups/
+
+# Uploaded / source data (sample files)
+resources/dwg/
+resources/dxf/
+resources/immagini/
+
+# Jupyter / notebooks
+.ipynb_checkpoints/
